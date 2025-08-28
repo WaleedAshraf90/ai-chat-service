@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is this service?",
+    "answer": "A minimal AI chat with RAG and a small web UI."
+  },
+  {
+    "question": "Which AI providers are supported?",
+    "answer": "OpenAI, Azure OpenAI, and a local dev provider."
+  },
+  {
+    "question": "How is context handled?",
+    "answer": "Per-session in-memory conversation history."
+  },
+  {
+    "question": "How do I authenticate?",
+    "answer": "Provide a Bearer token in the Authorization header if configured."
+  },
+  {
+    "question": "What is RAG?",
+    "answer": "Retrieval-Augmented Generation adds relevant FAQ snippets to the prompt."
+  },
+  {
+    "question": "Is there a health check?",
+    "answer": "Yes, /api/health returns status and system info."
+  },
+  {
+    "question": "How is rate limiting done?",
+    "answer": "A simple in-memory token bucket per session."
+  },
+  {
+    "question": "Can I run without internet?",
+    "answer": "Yes, use PROVIDER=local for offline development/testing."
+  },
+  {
+    "question": "How do I start the app?",
+    "answer": "Install requirements and run uvicorn app.main:app --port 8000."
+  },
+  {
+    "question": "Where is the web UI?",
+    "answer": "Served at / (root) with a simple single-page app."
+  }
+]
